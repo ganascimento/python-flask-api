@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtualenv
+venv/
+.env/
+
+# VSCode
+.vscode/
+
+# Migrations
+migrations/
+
+# Banco de dados
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Arquivos de ambiente
+.env
+
+# Outros
+.DS_Store
+*.swp
+
+# Testes
+.coverage
+htmlcov/
+
+# Flasgger static files
+static/

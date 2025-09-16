@@ -1,0 +1,11 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+PyJWT
+requests
+python-dotenv
+sqlalchemy
+psycopg2-binary
+marshmallow
+Flask-Migrate
+langchain-community
